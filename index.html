@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Design Portfolio</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Slideshow Section -->
+    <section id="home" class="hero-slideshow">
+        <div class="slideshow-container">
+            <div class="slide active">
+                <img src="g.jpg" alt="Adobe Photoshop Design">
+                <div class="slide-content">
+                    <h1>Adobe Photoshop Mastery</h1>
+                    <p>Creating stunning visual designs with professional tools</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="l.jpg" alt="Figma Design">
+                <div class="slide-content">
+                    <h1>Figma UI/UX Design</h1>
+                    <p>Building intuitive interfaces and user experiences</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="m.jpg" alt="Design Portfolio">
+                <div class="slide-content">
+                    <h1>Creative Portfolio</h1>
+                    <p>Showcasing innovative design solutions and digital artistry</p>
+                </div>
+            </div>
+            
+            <button class="slideshow-btn prev" onclick="changeSlide(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slideshow-btn next" onclick="changeSlide(1)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        
+        <div class="slideshow-dots">
+            <span class="dot active" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <h2 class="section-title">My Design Portfolio</h2>
+            
+            <!-- Category Filter -->
+            <div class="category-filter">
+                <button class="filter-btn active" data-category="all">All Designs</button>
+                <button class="filter-btn" data-category="photoshop">Adobe Photoshop</button>
+                <button class="filter-btn" data-category="figma">Figma Designs</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <!-- Adobe Photoshop Designs -->
+                <div class="portfolio-item" data-category="photoshop">
+                    <div class="portfolio-image">
+                        <img src="adobe/dd.jpg" alt="Adobe Design 1">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Creative Design</h3>
+                                <p>Adobe Photoshop</p>
+                                <button class="view-btn" onclick="openModal('photoshop-1')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="photoshop">
+                    <div class="portfolio-image">
+                        <img src="adobe/nnew month.jpg" alt="Adobe Design 2">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Monthly Design</h3>
+                                <p>Adobe Photoshop</p>
+                                <button class="view-btn" onclick="openModal('photoshop-2')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="photoshop">
+                    <div class="portfolio-image">
+                        <img src="adobe/Easter-Recovered.jpg" alt="Adobe Design 3">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Easter Design</h3>
+                                <p>Adobe Photoshop</p>
+                                <button class="view-btn" onclick="openModal('photoshop-3')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="photoshop">
+                    <div class="portfolio-image">
+                        <img src="adobe/birthday.jpg" alt="Adobe Design 4">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Birthday Design</h3>
+                                <p>Adobe Photoshop</p>
+                                <button class="view-btn" onclick="openModal('photoshop-4')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="photoshop">
+                    <div class="portfolio-image">
+                        <img src="adobe/JOKER.jpg" alt="Adobe Design 5">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Joker Design</h3>
+                                <p>Adobe Photoshop</p>
+                                <button class="view-btn" onclick="openModal('photoshop-5')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="photoshop">
+                    <div class="portfolio-image">
+                        <img src="adobe/Untitled-1.jpg" alt="Adobe Design 6">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Creative Artwork</h3>
+                                <p>Adobe Photoshop</p>
+                                <button class="view-btn" onclick="openModal('photoshop-6')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Figma Designs -->
+                <div class="portfolio-item" data-category="figma">
+                    <div class="portfolio-image">
+                        <img src="figma/Hero.png" alt="Figma Design 1">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Hero Section Design</h3>
+                                <p>Figma</p>
+                                <button class="view-btn" onclick="openModal('figma-1')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="figma">
+                    <div class="portfolio-image">
+                        <img src="figma/login.png" alt="Figma Design 2">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Login Interface</h3>
+                                <p>Figma</p>
+                                <button class="view-btn" onclick="openModal('figma-2')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="figma">
+                    <div class="portfolio-image">
+                        <img src="figma/glass card.png" alt="Figma Design 3">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Glass Card Design</h3>
+                                <p>Figma</p>
+                                <button class="view-btn" onclick="openModal('figma-3')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="figma">
+                    <div class="portfolio-image">
+                        <img src="figma/gym site.png" alt="Figma Design 4">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Gym Website Design</h3>
+                                <p>Figma</p>
+                                <button class="view-btn" onclick="openModal('figma-4')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="figma">
+                    <div class="portfolio-image">
+                        <img src="figma/page.png" alt="Figma Design 5">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Page Layout Design</h3>
+                                <p>Figma</p>
+                                <button class="view-btn" onclick="openModal('figma-5')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="figma">
+                    <div class="portfolio-image">
+                        <img src="figma/hero 1.png" alt="Figma Design 6">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Hero 1 Design</h3>
+                                <p>Figma</p>
+                                <button class="view-btn" onclick="openModal('figma-6')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="figma">
+                    <div class="portfolio-image">
+                        <img src="figma/hero 2.png" alt="Figma Design 7">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Hero 2 Design</h3>
+                                <p>Figma</p>
+                                <button class="view-btn" onclick="openModal('figma-7')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="figma">
+                    <div class="portfolio-image">
+                        <img src="figma/hero 3.png" alt="Figma Design 8">
+                        <div class="portfolio-overlay">
+                            <div class="portfolio-info">
+                                <h3>Hero 3 Design</h3>
+                                <p>Figma</p>
+                                <button class="view-btn" onclick="openModal('figma-8')">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Design Details -->
+    <div id="designModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImg" src="" alt="Design">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle"></h2>
+                    <p id="modalCategory"></p>
+                    <p id="modalDescription"></p>
+                    <div class="modal-tags">
+                        <span class="tag">Design</span>
+                        <span class="tag">Creative</span>
+                        <span class="tag">Professional</span>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="view-full-btn" onclick="viewFullDesign()">
+                            <i class="fas fa-expand"></i>
+                            View Full Design
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a passionate designer with expertise in Adobe Photoshop and Figma. I create compelling visual experiences that combine creativity with strategic thinking.</p>
+                    <p>My work spans across brand identity, digital art, UI/UX design, and web design, always focusing on delivering high-quality, user-centered solutions.</p>
+                </div>
+                <div class="skills">
+                    <h3>Skills & Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Adobe Photoshop</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">UI/UX Design</span>
+                        <span class="skill-tag">Brand Identity</span>
+                        <span class="skill-tag">Digital Art</span>
+                        <span class="skill-tag">Web Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's work together</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>afaricollin28@gmail..com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+233 59 705 4180</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Design Studio, Creative City</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Design Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
